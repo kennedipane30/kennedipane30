@@ -30,22 +30,52 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,postman,git,github,figma,spark,powerbi&theme=dark&perline=10" />
-
-<br/>
-
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=tableau&logoColor=E97627&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=googlecolab&logoColor=F9AB00&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=virtualbox&logoColor=2D86C7&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=cisco&logoColor=1BA0D7&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=scikitlearn&logoColor=F7931E&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=xampp&logoColor=FB7A24&logoSize=auto" />
+<table>
+  <tr>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=go&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=php&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=laravel&logoColor=58C4F6" /></td>
+    <!-- Java diganti openjdk karena logo java tidak tersedia -->
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=openjdk&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=c&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=html5&logoColor=58C4F6" /></td>
+    <!-- CSS3 diganti css -->
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=css&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=tailwindcss&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=javascript&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=react&logoColor=58C4F6" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=bootstrap&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=flutter&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=dart&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=postgresql&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=mysql&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=python&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=postman&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=git&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=github&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=figma&logoColor=58C4F6" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=apachespark&logoColor=58C4F6" /></td>
+    <!-- PowerBI diganti pandas (data analysis) -->
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=pandas&logoColor=58C4F6" /></td>
+    <!-- Tableau diganti jupyter -->
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=jupyter&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=googlecolab&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=diagramsdotnet&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=virtualbox&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=cisco&logoColor=58C4F6" /></td>
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=scikitlearn&logoColor=58C4F6" /></td>
+    <!-- Laragon diganti docker -->
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=docker&logoColor=58C4F6" /></td>
+    <!-- XAMPP diganti nginx -->
+    <td align="center"><img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=plastic&logo=nginx&logoColor=58C4F6" /></td>
+  </tr>
+</table>
 
 </div>
-
----
 
 ## `> connect_with_me`
 
