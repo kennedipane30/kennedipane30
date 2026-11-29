@@ -6,8 +6,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=240&section=header&text=KENNEDI%20PANE&fontSize=56&fontColor=58C4F6&fontAlign=50&fontAlignY=42&desc=Software%20Engineer%20%7C%20Developer%20%7C%20Data%20Analyst&descSize=18&descAlign=50&descAlignY=68" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58C4F6&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Turning+Data+Into+Insights;Turning+Ideas+Into+Code;Learning.+Building.+Improving." alt="Typing SVG" />
-
 <br/>
 
 <a href="https://kennedi.panee.workers.dev/">
@@ -16,21 +14,31 @@
 
 </div>
 
----
-
-## `> whoami`
-
-<div align="center">
-
-### Kennedi Pane
-
-**Software Engineer · Developer · Data Analyst**
-
-</div>
+<br/>
 
 <p align="center">
-Technology enthusiast passionate about building digital solutions, analyzing data, and developing software that solves real-world problems.<br/>
-Informatics student at <b>Institut Teknologi Del</b>.
+👋 <b>Hi, I'm Kennedi Pane!</b>
+</p>
+
+<p align="center">
+I'm a <b>Software Engineer</b>, <b>Developer</b>, and <b>Data Analyst</b><br/>
+currently studying <b>D3 Information Technology (Teknologi Informasi)</b> at <b>Institut Teknologi Del</b>,<br/>
+based in <b>Sitoluama</b>, <b>Indonesia</b> 🇮🇩
+</p>
+
+<p align="center">
+I love <b>building digital solutions</b>, <b>turning raw data into insights</b>, and creating software that <b>solves real-world problems</b>.<br/>
+My main focus is on <b>Backend Development</b> with <b>Golang</b> and <b>Laravel</b>, <b>Cross-Platform Mobile Apps</b> with <b>Flutter</b>,<br/>
+and <b>Data Analysis</b> with <b>Python</b>, <b>Machine Learning</b>, <b>Power BI</b>, and <b>Tableau</b>.
+</p>
+
+<p align="center">
+I work with <b>PostgreSQL</b> and <b>MySQL</b> for reliable data storage, and use <b>Git</b>, <b>GitHub</b>, and <b>Figma</b> to collaborate, version, and design great experiences.<br/>
+I believe in <b>clean & maintainable code</b>, <b>continuous learning</b>, and <b>building meaningful solutions</b>.
+</p>
+
+<p align="center">
+🚀 <b>Always learning. Always building. Always improving.</b>
 </p>
 
 <p align="center">
@@ -51,7 +59,14 @@ Informatics student at <b>Institut Teknologi Del</b>.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,react,nodejs,laravel,tailwind,mysql,aws,git,github,vscode,figma&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,powerbi,git,github,figma&theme=dark&perline=10" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=58C4F6" />
+<img src="https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge&logo=tableau&logoColor=58C4F6" />
+<img src="https://img.shields.io/badge/Laragon-0D1117?style=for-the-badge&logo=laragon&logoColor=58C4F6" />
+<img src="https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=58C4F6" />
 
 </div>
 
