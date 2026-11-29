@@ -26,7 +26,7 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 ---
 
-## `> tech_stack`
+### `> tech_stack`
 
 <div align="center">
 
@@ -41,7 +41,7 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 </div>
 
-## `> connect_with_me`
+### `> connect_with_me`
 
 <div align="center">
 
