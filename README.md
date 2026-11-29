@@ -49,21 +49,17 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 <br/>
 
-<!-- Card sosial media (rounded) -->
-<a href="https://github.com/kennedipane30"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="90" alt="GitHub" /></a>
-&nbsp;
-<a href="https://www.instagram.com/kenn_edii_pane/"><img src="https://skillicons.dev/icons?i=instagram" width="90" alt="Instagram" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/kennedi-pane-83144b399"><img src="https://skillicons.dev/icons?i=linkedin" width="90" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://kennedi.panee.workers.dev/"><img src="https://skillicons.dev/icons?i=cloudflare" width="90" alt="Portfolio" /></a>
+<!-- Baris 1: GitHub (kiri) & Instagram (kanan) -->
+<a href="https://github.com/kennedipane30"><img src="https://img.shields.io/badge/GitHub-kennedipane30-1F2937?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" height="52" alt="GitHub" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/kenn_edii_pane/"><img src="https://img.shields.io/badge/Instagram-kenn__edii__pane-1F2937?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0D1117" height="52" alt="Instagram" /></a>
 
 <br/>
 
-<b><a href="https://github.com/kennedipane30">GitHub</a></b> &nbsp;·&nbsp;
-<b><a href="https://www.instagram.com/kenn_edii_pane/">@kenn_edii_pane</a></b> &nbsp;·&nbsp;
-<b><a href="https://www.linkedin.com/in/kennedi-pane-83144b399">LinkedIn</a></b> &nbsp;·&nbsp;
-<b><a href="https://kennedi.panee.workers.dev/">Portfolio</a></b>
+<!-- Baris 2: LinkedIn (kiri) & Portfolio (kanan) -->
+<a href="https://www.linkedin.com/in/kennedi-pane-83144b399"><img src="https://img.shields.io/badge/LinkedIn-Kennedi%20Pane-1F2937?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0D1117" height="52" alt="LinkedIn" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://kennedi.panee.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-kennedi.panee.workers.dev-1F2937?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=0D1117" height="52" alt="Portfolio" /></a>
 
 </div>
 
