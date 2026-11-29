@@ -18,10 +18,11 @@
 
 <p align="center">
 👋 <b>Hi, I'm Kennedi Pane!</b><br/>
-A <b>Software Engineer</b>, <b>Developer</b>, and <b>Data Analyst</b> studying <b>D3 Information Technology</b> at <b>Institut Teknologi Del</b>, based in <b>Sitoluama, Indonesia</b>.<br/>
-I love <b>building digital solutions</b>, <b>turning raw data into insights</b>, and creating software that <b>solves real-world problems</b>.<br/>
-My focus is <b>Backend Development</b> with <b>Golang</b> and <b>Laravel</b>, <b>Mobile Apps</b> with <b>Flutter</b>, and <b>Data Analysis</b> with <b>Python</b> and <b>Machine Learning</b>.<br/>
-🚀 <b>Always learning. Always building. Always improving.</b>
+A <b>Software Engineer</b>, <b>Developer</b>, and <b>Data Analyst</b><br/>
+studying <b>D3 Information Technology</b> at <b>Institut Teknologi Del</b>,<br/>
+based in <b>Sitoluama, Indonesia</b>.<br/>
+I love <b>building digital solutions</b>, <b>turning raw data into insights</b>,<br/>
+and creating software that <b>solves real-world problems</b>.
 </p>
 
 <div align="center">
@@ -38,19 +39,19 @@ My focus is <b>Backend Development</b> with <b>Golang</b> and <b>Laravel</b>, <b
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,spark,postman,git,github,figma&theme=dark&perline=11" />
+<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,postman,git,github,figma&theme=dark&perline=10" />
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
-<img src="https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge&logo=tableau&logoColor=E97627" />
-<img src="https://img.shields.io/badge/Google%20Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" />
-<img src="https://img.shields.io/badge/Draw.io-0D1117?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705" />
-<img src="https://img.shields.io/badge/Oracle%20VM-0D1117?style=for-the-badge&logo=virtualbox&logoColor=183A61" />
-<img src="https://img.shields.io/badge/Router-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
-<img src="https://img.shields.io/badge/Machine%20Learning-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=58C4F6" />
-<img src="https://img.shields.io/badge/Laragon-0D1117?style=for-the-badge&logo=laragon&logoColor=58C4F6" />
-<img src="https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=FB7A24" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=powerbi&logoColor=F2C811&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=tableau&logoColor=E97627&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=googlecolab&logoColor=F9AB00&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=virtualbox&logoColor=2D86C7&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=cisco&logoColor=1BA0D7&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=scikitlearn&logoColor=F7931E&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=xampp&logoColor=FB7A24&logoSize=auto" />
 
 </div>
 
@@ -64,17 +65,17 @@ My focus is <b>Backend Development</b> with <b>Golang</b> and <b>Laravel</b>, <b
 
 <br/><br/>
 
-<a href="https://kennedi.panee.workers.dev/">
-<img src="https://img.shields.io/badge/Portfolio-58C4F6?style=for-the-badge&logo=cloudflare&logoColor=0D1117&labelColor=0D1117" />
+<a href="https://github.com/kennedipane30">
+<img src="https://img.shields.io/badge/-kennedipane30-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
-</a>
-<a href="https://github.com/kennedipane30">
-<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=181717&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/-Kennedi%20Pane-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://www.instagram.com/kenn_edii_pane/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/-kenn__edii__pane-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://kennedi.panee.workers.dev/">
+<img src="https://img.shields.io/badge/-kennedi.panee.workers.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
 </a>
 
 </div>
