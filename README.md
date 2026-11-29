@@ -12,12 +12,11 @@
 
 <br/>
 
-<p align="center">
 I am <b>Kennedi Pane</b>, a <b>Data Analyst</b> and <b>Software Engineer</b> from <b>Sitoluama, North Sumatra</b>.<br/>
-An <b>Information Technology</b> student at <b>Institut Teknologi Del</b><br/>
-with expertise in <b>web development</b>, <b>mobile applications</b>, <b>backend development</b>,<br/>
-as well as <b>data analysis</b> and <b>machine learning</b>.
-</p>
+An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with expertise in <b>web development</b>,<br/>
+<b>mobile applications</b>, <b>backend development</b>, as well as <b>data analysis</b> and <b>machine learning</b>.
+
+<br/><br/>
 
 <a href="https://kennedi.panee.workers.dev/">
 <img src="https://img.shields.io/badge/View%20My%20Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58C4F6&labelColor=0D1117&color=58C4F6" />
@@ -31,20 +30,18 @@ as well as <b>data analysis</b> and <b>machine learning</b>.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,postman,git,github,figma&theme=dark&perline=10" />
+<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,postman,git,github,figma,spark,powerbi&theme=dark&perline=10" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-242938?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
-<img src="https://img.shields.io/badge/Tableau-242938?style=for-the-badge&logo=tableau&logoColor=E97627" />
-<img src="https://img.shields.io/badge/Apache%20Spark-242938?style=for-the-badge&logo=apachespark&logoColor=E25A1C" />
-<img src="https://img.shields.io/badge/Google%20Colab-242938?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" />
-<img src="https://img.shields.io/badge/Draw.io-242938?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705" />
-<img src="https://img.shields.io/badge/Oracle%20VM-242938?style=for-the-badge&logo=virtualbox&logoColor=2D86C7" />
-<img src="https://img.shields.io/badge/Router-242938?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
-<img src="https://img.shields.io/badge/Machine%20Learning-242938?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-<img src="https://img.shields.io/badge/Laragon-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD" />
-<img src="https://img.shields.io/badge/XAMPP-242938?style=for-the-badge&logo=xampp&logoColor=FB7A24" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=tableau&logoColor=E97627&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=googlecolab&logoColor=F9AB00&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=virtualbox&logoColor=2D86C7&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=cisco&logoColor=1BA0D7&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=scikitlearn&logoColor=F7931E&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD&logoSize=auto" />
+<img height="48" src="https://img.shields.io/badge/-%20%20-242938?style=for-the-badge&logo=xampp&logoColor=FB7A24&logoSize=auto" />
 
 </div>
 
@@ -58,15 +55,36 @@ as well as <b>data analysis</b> and <b>machine learning</b>.
 
 <br/><br/>
 
-<a href="https://www.instagram.com/kenn_edii_pane/">
-<img src="https://img.shields.io/badge/Instagram-kenn__edii__pane-5B7DB1?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+<table>
+<tr>
+<td>
 <a href="https://github.com/kennedipane30">
-<img src="https://img.shields.io/badge/GitHub-kennedipane30-5B7DB1?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-KENNEDIPANE30%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=github&logoColor=181717&labelColor=FFFFFF&color=FFFFFF" />
 </a>
+</td>
+</tr>
+<tr>
+<td>
 <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-<img src="https://img.shields.io/badge/LinkedIn-Kennedi%20Pane-5B7DB1?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-KENNEDI%20PANE%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=FFFFFF&color=FFFFFF" />
 </a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://www.instagram.com/kenn_edii_pane/">
+<img src="https://img.shields.io/badge/Instagram-%40KENN__EDII__PANE%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=FFFFFF&color=FFFFFF" />
+</a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://kennedi.panee.workers.dev/">
+<img src="https://img.shields.io/badge/Portfolio-KENNEDI.PANEE.WORKERS.DEV%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=FFFFFF&color=FFFFFF" />
+</a>
+</td>
+</tr>
+</table>
 
 </div>
 
