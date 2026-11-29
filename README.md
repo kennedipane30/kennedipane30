@@ -1,55 +1,181 @@
-<h1 align="center">Hi 👋, I'm Kennedi Pane</h1>
-<h3 align="center">Software Engineer & Tech Enthusiast from Indonesia</h3>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Developer;Open+Source+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
-  </a>
+<!-- ======================================================= -->
+<!--                 KENNEDI PANE PROFILE                     -->
+<!-- ======================================================= -->
+
+<div align="center">
+
+<!-- HERO SECTION -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=220&section=header&text=KENNEDI%20PANE&fontSize=55&fontColor=58C4F6&fontAlign=50&fontAlignY=45&desc=Software%20Engineer%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descSize=17&descAlign=50&descAlignY=70" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58C4F6&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Turning+Ideas+Into+Code;Exploring+Web+%26+Cloud+Technologies;Learning.+Building.+Improving." alt="Typing SVG" />
+
+<br/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=kennedipane30&label=PROFILE%20VIEWS&color=0D1117&style=flat-square" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kennedipane30&label=Profile%20views&color=0e75b6&style=flat-square" alt="kennedipane30" />
-</p>
-
-<p align="center">
-  <a href="https://instagram.com/kennedii_pane" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://linkedin.com/in/kennedi-pane-83144b399" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+</div>
 
 ---
 
-### 🧑‍💻 About Me
+## `> whoami`
 
-- 🔭 I’m currently studying at **Institut Teknologi Del**
-- 🌱 I’m currently learning **Web Development & Cloud Technologies**
-- 💬 Ask me about **Programming, PHP, or Laravel**
-- 📫 How to reach me: **Sitoluama, Toba, Sumatera Utara**
-- ⚡ Fun fact: **I love turning coffee into code ☕**
+<img align="right" width="280" src="https://github-readme-stats.vercel.app/api?username=kennedipane30&show_icons=true&hide_border=true&title_color=58C4F6&icon_color=58C4F6&text_color=C9D1D9&bg_color=0D1117&rank_icon=github" />
+
+```yaml
+name: Kennedi Pane
+role: Software Engineer & Developer
+location: Sitoluama, North Sumatra, Indonesia
+
+education:
+  institution: Institut Teknologi Del
+
+interests:
+  - Web Development
+  - Software Engineering
+  - Cloud Technologies
+  - Backend Development
+  - System Development
+
+currently_learning:
+  - Web Technologies
+  - Cloud Computing
+  - Software Architecture
+```
+
+I'm a technology enthusiast with a strong interest in software development, web technologies, and cloud computing.
+
+I enjoy exploring new technologies, building applications, solving problems, and transforming ideas into functional digital solutions.
+
+<br clear="right"/>
 
 ---
 
-### 🛠️ Languages and Tools
+## `> tech_stack`
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,php,laravel,mysql,tailwind,git,github,vscode,figma" alt="Tech Stack" />
-</p>
+### Programming Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php&theme=dark" />
+
+</div>
+
+### Frameworks & Libraries
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,laravel,tailwind&theme=dark" />
+
+</div>
+
+### Database & Cloud
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,aws&theme=dark" />
+
+</div>
+
+### Tools & Environment
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+
+</div>
 
 ---
 
-### 📊 GitHub Statistics
+## `> github_analytics`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kennedipane30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kennedipane30&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180em" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=kennedipane30&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kennedipane30&show_icons=true&theme=transparent&hide_border=true&title_color=58C4F6&icon_color=58C4F6&text_color=C9D1D9&count_private=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kennedipane30&layout=compact&theme=transparent&hide_border=true&title_color=58C4F6&text_color=C9D1D9&langs_count=8" />
+
+</div>
+
+---
+
+## `> contribution_activity`
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=kennedipane30&theme=transparent&hide_border=true&ring=58C4F6&fire=58C4F6&currStreakLabel=58C4F6&sideLabels=C9D1D9&dates=8B949E" width="90%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kennedipane30&bg_color=0D1117&color=58C4F6&line=58C4F6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## `> featured_projects`
+
+<div align="center">
+
+<a href="https://github.com/kennedipane30">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kennedipane30&repo=YOUR_REPOSITORY_NAME&theme=transparent&hide_border=true&title_color=58C4F6&text_color=C9D1D9" />
+</a>
+
+</div>
+
+> Replace `YOUR_REPOSITORY_NAME` with the repository you want to showcase.
+
+---
+
+## `> developer_mindset`
+
+<div align="center">
+
+| | |
+|:---:|:---|
+| **01** | Continuous Learning |
+| **02** | Problem Solving |
+| **03** | Clean & Maintainable Code |
+| **04** | Building Meaningful Solutions |
+| **05** | Exploring New Technologies |
+
+</div>
+
+---
+
+## `> connect_with_me`
+
+<div align="center">
+
+<a href="https://www.instagram.com/kenn edii_pane/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/kennedipane30">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### <code>Building the future, one commit at a time.</code>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=100&section=footer" width="100%" />
+
+</div>
+
 
 ---
 
