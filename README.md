@@ -41,6 +41,8 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 </div>
 
+---
+
 <h3 align="center">Connect With Me</h3>
 
 <div align="center">
@@ -74,6 +76,8 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 </p>
 
 </div>
+
+---
 
 <h3 align="center">My Contribution Snake</h3>
 
