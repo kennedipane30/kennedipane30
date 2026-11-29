@@ -29,8 +29,7 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 ## `> tech_stack`
 
 <div align="center">
-
-<table style="border-collapse: separate; border-spacing: 20px 15px;">
+<table style="border-collapse: separate; border-spacing: 15px;">
   <tr>
     <td align="center"><img src="https://cdn.simpleicons.org/go/58C4F6" height="65" /></td>
     <td align="center"><img src="https://cdn.simpleicons.org/php/58C4F6" height="65" /></td>
@@ -68,9 +67,7 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
     <td align="center"><img src="https://cdn.simpleicons.org/nginx/58C4F6" height="65" /></td>
   </tr>
 </table>
-
 </div>
-
 ## `> connect_with_me`
 
 <div align="center">
@@ -79,48 +76,27 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 <br/><br/>
 
-<table>
-<tr>
-<td>
 <a href="https://github.com/kennedipane30">
-<img src="https://img.shields.io/badge/GitHub-KENNEDIPANE30%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=github&logoColor=181717&labelColor=FFFFFF&color=FFFFFF" />
+  <img src="https://img.shields.io/badge/GitHub-KENNEDIPANE30%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=github&logoColor=181717&labelColor=FFFFFF&color=FFFFFF" />
 </a>
-</td>
-</tr>
-<tr>
-<td>
-<a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-<img src="https://img.shields.io/badge/LinkedIn-KENNEDI%20PANE%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=FFFFFF&color=FFFFFF" />
-</a>
-</td>
-</tr>
-<tr>
-<td>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/kenn_edii_pane/">
-<img src="https://img.shields.io/badge/Instagram-%40KENN__EDII__PANE%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=FFFFFF&color=FFFFFF" />
+  <img src="https://img.shields.io/badge/Instagram-%40KENN__EDII__PANE%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=FFFFFF&color=FFFFFF" />
 </a>
-</td>
-</tr>
-<tr>
-<td>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
+  <img src="https://img.shields.io/badge/LinkedIn-KENNEDI%20PANE%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=FFFFFF&color=FFFFFF" />
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://kennedi.panee.workers.dev/">
-<img src="https://img.shields.io/badge/Portfolio-KENNEDI.PANEE.WORKERS.DEV%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=FFFFFF&color=FFFFFF" />
+  <img src="https://img.shields.io/badge/Portfolio-KENNEDI.PANEE.WORKERS.DEV%20%20%E2%86%97-FFFFFF?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=FFFFFF&color=FFFFFF" />
 </a>
-</td>
-</tr>
-</table>
 
 </div>
 
----
-
-<div align="center">
-
-### <code>Building the future, one commit at a time.</code>
-
-</div>
-
-### 🐍 My Contribution Snake
+###  My Contribution Snake
 
 <p align="center">
   <picture>
