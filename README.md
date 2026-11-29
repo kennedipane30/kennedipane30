@@ -54,70 +54,78 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
     <!-- ================= KOLOM KIRI ================= -->
     <td valign="top" align="center">
 
+      <br/>
+
       <!-- Card 1: GitHub -->
       <table align="center">
         <tr>
-          <td width="340" valign="middle">
+          <td width="400" valign="middle">
             <a href="https://github.com/kennedipane30">
-              <img src="https://skillicons.dev/icons?i=github&theme=dark" width="72" align="left" hspace="16" vspace="10" alt="GitHub" />
+              <img src="https://skillicons.dev/icons?i=github&theme=dark" width="84" align="left" hspace="18" vspace="14" alt="GitHub" />
             </a>
             <br/>
             <b>GitHub</b><br/>
-            <a href="https://github.com/kennedipane30">kennedipane30</a>
+            <a href="https://github.com/kennedipane30">kennedipane30 ↗</a>
+          </td>
+        </tr>
+      </table>
+
+      <br/><br/>
+
+      <!-- Card 2: LinkedIn -->
+      <table align="center">
+        <tr>
+          <td width="400" valign="middle">
+            <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
+              <img src="https://skillicons.dev/icons?i=linkedin" width="84" align="left" hspace="18" vspace="14" alt="LinkedIn" />
+            </a>
+            <br/>
+            <b>LinkedIn</b><br/>
+            <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane ↗</a>
           </td>
         </tr>
       </table>
 
       <br/>
-
-      <!-- Card 2: LinkedIn -->
-      <table align="center">
-        <tr>
-          <td width="340" valign="middle">
-            <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-              <img src="https://skillicons.dev/icons?i=linkedin" width="72" align="left" hspace="16" vspace="10" alt="LinkedIn" />
-            </a>
-            <br/>
-            <b>LinkedIn</b><br/>
-            <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane</a>
-          </td>
-        </tr>
-      </table>
 
     </td>
 
     <!-- ================= KOLOM KANAN ================= -->
     <td valign="top" align="center">
 
+      <br/>
+
       <!-- Card 3: Instagram -->
       <table align="center">
         <tr>
-          <td width="340" valign="middle">
+          <td width="400" valign="middle">
             <a href="https://www.instagram.com/kenn_edii_pane/">
-              <img src="https://skillicons.dev/icons?i=instagram" width="72" align="left" hspace="16" vspace="10" alt="Instagram" />
+              <img src="https://skillicons.dev/icons?i=instagram" width="84" align="left" hspace="18" vspace="14" alt="Instagram" />
             </a>
             <br/>
             <b>Instagram</b><br/>
-            <a href="https://www.instagram.com/kenn_edii_pane/">@kenn_edii_pane</a>
+            <a href="https://www.instagram.com/kenn_edii_pane/">@kenn_edii_pane ↗</a>
+          </td>
+        </tr>
+      </table>
+
+      <br/><br/>
+
+      <!-- Card 4: Portfolio -->
+      <table align="center">
+        <tr>
+          <td width="400" valign="middle">
+            <a href="https://kennedi.panee.workers.dev/">
+              <img src="https://skillicons.dev/icons?i=cloudflare" width="84" align="left" hspace="18" vspace="14" alt="Portfolio" />
+            </a>
+            <br/>
+            <b>Portfolio</b><br/>
+            <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev ↗</a>
           </td>
         </tr>
       </table>
 
       <br/>
-
-      <!-- Card 4: Portfolio -->
-      <table align="center">
-        <tr>
-          <td width="340" valign="middle">
-            <a href="https://kennedi.panee.workers.dev/">
-              <img src="https://skillicons.dev/icons?i=cloudflare" width="72" align="left" hspace="16" vspace="10" alt="Portfolio" />
-            </a>
-            <br/>
-            <b>Portfolio</b><br/>
-            <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
-          </td>
-        </tr>
-      </table>
 
     </td>
   </tr>
