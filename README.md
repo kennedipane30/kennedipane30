@@ -17,32 +17,11 @@
 <br/>
 
 <p align="center">
-👋 <b>Hi, I'm Kennedi Pane!</b>
-</p>
-
-<p align="center">
-I'm a <b>Software Engineer</b>, <b>Developer</b>, and <b>Data Analyst</b><br/>
-currently studying <b>D3 Information Technology (Teknologi Informasi)</b> at <b>Institut Teknologi Del</b>,<br/>
-based in <b>Sitoluama</b>, <b>Indonesia</b> 🇮🇩
-</p>
-
-<p align="center">
+👋 <b>Hi, I'm Kennedi Pane!</b><br/>
+A <b>Software Engineer</b>, <b>Developer</b>, and <b>Data Analyst</b> studying <b>D3 Information Technology</b> at <b>Institut Teknologi Del</b>, based in <b>Sitoluama, Indonesia</b>.<br/>
 I love <b>building digital solutions</b>, <b>turning raw data into insights</b>, and creating software that <b>solves real-world problems</b>.<br/>
-My main focus is on <b>Backend Development</b> with <b>Golang</b> and <b>Laravel</b>, <b>Cross-Platform Mobile Apps</b> with <b>Flutter</b>,<br/>
-and <b>Data Analysis</b> with <b>Python</b>, <b>Machine Learning</b>, <b>Power BI</b>, and <b>Tableau</b>.
-</p>
-
-<p align="center">
-I work with <b>PostgreSQL</b> and <b>MySQL</b> for reliable data storage, and use <b>Git</b>, <b>GitHub</b>, and <b>Figma</b> to collaborate, version, and design great experiences.<br/>
-I believe in <b>clean & maintainable code</b>, <b>continuous learning</b>, and <b>building meaningful solutions</b>.
-</p>
-
-<p align="center">
+My focus is <b>Backend Development</b> with <b>Golang</b> and <b>Laravel</b>, <b>Mobile Apps</b> with <b>Flutter</b>, and <b>Data Analysis</b> with <b>Python</b> and <b>Machine Learning</b>.<br/>
 🚀 <b>Always learning. Always building. Always improving.</b>
-</p>
-
-<p align="center">
-<code>BUILD &gt; LEARN &gt; INNOVATE</code>
 </p>
 
 <div align="center">
@@ -59,14 +38,19 @@ I believe in <b>clean & maintainable code</b>, <b>continuous learning</b>, and <
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,powerbi,git,github,figma&theme=dark&perline=10" />
+<img src="https://skillicons.dev/icons?i=go,php,laravel,java,c,html,css,tailwind,js,react,bootstrap,flutter,dart,postgres,mysql,python,spark,postman,git,github,figma&theme=dark&perline=11" />
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/Power%20BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge&logo=tableau&logoColor=E97627" />
+<img src="https://img.shields.io/badge/Google%20Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" />
+<img src="https://img.shields.io/badge/Draw.io-0D1117?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705" />
+<img src="https://img.shields.io/badge/Oracle%20VM-0D1117?style=for-the-badge&logo=virtualbox&logoColor=183A61" />
+<img src="https://img.shields.io/badge/Router-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
 <img src="https://img.shields.io/badge/Machine%20Learning-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=58C4F6" />
-<img src="https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge&logo=tableau&logoColor=58C4F6" />
 <img src="https://img.shields.io/badge/Laragon-0D1117?style=for-the-badge&logo=laragon&logoColor=58C4F6" />
-<img src="https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=58C4F6" />
+<img src="https://img.shields.io/badge/XAMPP-0D1117?style=for-the-badge&logo=xampp&logoColor=FB7A24" />
 
 </div>
 
@@ -76,17 +60,21 @@ I believe in <b>clean & maintainable code</b>, <b>continuous learning</b>, and <
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58C4F6&center=true&vCenter=true&width=520&lines=Let's+connect+and+build+something+amazing!;Open+for+collaboration+%26+opportunities" alt="Connect" />
+
+<br/><br/>
+
 <a href="https://kennedi.panee.workers.dev/">
-<img src="https://img.shields.io/badge/Portfolio-58C4F6?style=for-the-badge&logo=cloudflare&logoColor=0D1117" />
+<img src="https://img.shields.io/badge/Portfolio-58C4F6?style=for-the-badge&logo=cloudflare&logoColor=0D1117&labelColor=0D1117" />
 </a>
 <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
 </a>
 <a href="https://github.com/kennedipane30">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=181717&labelColor=0D1117" />
 </a>
 <a href="https://www.instagram.com/kenn_edii_pane/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117" />
 </a>
 
 </div>
@@ -110,7 +98,3 @@ I believe in <b>clean & maintainable code</b>, <b>continuous learning</b>, and <
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=100&section=footer" width="100%" />
-
-<p align="center">
-  <i>Let's connect and build something amazing together! 🚀</i>
-</p>
