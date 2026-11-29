@@ -49,39 +49,40 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/kennedipane30">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="72" align="middle" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;<b>GitHub</b> · <a href="https://github.com/kennedipane30">kennedipane30</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/kenn_edii_pane/">
-    <img src="https://skillicons.dev/icons?i=instagram" width="72" align="middle" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;<b>Instagram</b> · <a href="https://www.instagram.com/kenn_edii_pane/">@kenn_edii_pane</a>
-</p>
+<div align="left">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="72" align="middle" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;<b>LinkedIn</b> · <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://kennedi.panee.workers.dev/">
-    <img src="https://skillicons.dev/icons?i=cloudflare" width="72" align="middle" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;<b>Portfolio</b> · <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
-</p>
-  <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="72" align="middle" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;<b>LinkedIn</b> · <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://kennedi.panee.workers.dev/">
-    <img src="https://skillicons.dev/icons?i=cloudflare" width="72" align="middle" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;<b>Portfolio</b> · <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
-</p>
+<a href="https://github.com/kennedipane30">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="72" align="left" hspace="14" vspace="4" alt="GitHub" />
+</a>
+<br/>
+<b>GitHub</b><br/>
+<a href="https://github.com/kennedipane30">kennedipane30</a>
+<br/><br/>
+
+<a href="https://www.instagram.com/kenn_edii_pane/">
+  <img src="https://skillicons.dev/icons?i=instagram" width="72" align="left" hspace="14" vspace="4" alt="Instagram" />
+</a>
+<br/>
+<b>Instagram</b><br/>
+<a href="https://www.instagram.com/kenn_edii_pane/">@kenn_edii_pane</a>
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="72" align="left" hspace="14" vspace="4" alt="LinkedIn" />
+</a>
+<br/>
+<b>LinkedIn</b><br/>
+<a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane</a>
+<br/><br/>
+
+<a href="https://kennedi.panee.workers.dev/">
+  <img src="https://skillicons.dev/icons?i=cloudflare" width="72" align="left" hspace="14" vspace="4" alt="Portfolio" />
+</a>
+<br/>
+<b>Portfolio</b><br/>
+<a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
+
+</div>
 
 </div>
 
