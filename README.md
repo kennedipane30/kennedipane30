@@ -72,6 +72,16 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
   </a>
   &nbsp;&nbsp;<b>Portfolio</b> · <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
 </p>
+  <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="72" align="middle" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;<b>LinkedIn</b> · <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://kennedi.panee.workers.dev/">
+    <img src="https://skillicons.dev/icons?i=cloudflare" width="72" align="middle" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;<b>Portfolio</b> · <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
+</p>
 
 </div>
 
