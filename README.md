@@ -22,10 +22,6 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 <img src="https://img.shields.io/badge/View%20My%20Portfolio-0D1117?style=for-the-badge&labelColor=0D1117&color=58C4F6" />
 </a>
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Gowee/nyancat-svg/master/nyancat.svg" width="700" alt="Nyan Cat animation" />
-
 </div>
 
 ---
