@@ -19,7 +19,7 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 <br/><br/>
 
 <a href="https://kennedi.panee.workers.dev/">
-<img src="https://img.shields.io/badge/View%20My%20Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58C4F6&labelColor=0D1117&color=58C4F6" />
+<img src="https://img.shields.io/badge/View%20My%20Portfolio-0D1117?style=for-the-badge&labelColor=0D1117&color=58C4F6" />
 </a>
 
 </div>
