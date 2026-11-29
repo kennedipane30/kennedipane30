@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=240&section=header&text=KENNEDI%20PANE&fontSize=56&fontColor=58C4F6&fontAlign=50&fontAlignY=42&desc=Software%20Engineer%20%7C%20Developer%20%7C%20Data%20Analyst&descSize=18&descAlign=50&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=240&section=header&text=KENNEDI%20PANE&fontSize=56&fontColor=58C4F6&fontAlign=50&fontAlignY=42&desc=Software%20Engineer%20%7C%20Developer%20%7C%20Data%20Analyst&descSize=18&descAlign=50&descAlignY=68&animation=twinkling" width="100%" />
 
 <br/>
 
@@ -89,6 +89,8 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 </table>
 
 </div>
+
+
 ###  My Contribution Snake
 
 <p align="center">
@@ -99,4 +101,4 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=40&section=footer&animation=twinkling" width="100%" />
