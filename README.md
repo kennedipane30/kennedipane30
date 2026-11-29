@@ -79,8 +79,18 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 ---
 
-<h3 align="center">My Contribution Snake</h3>
+<h3 align="center">KENNEDI</h3>
 
+<!-- Grafik Pac-Man -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kennedipane30/kennedipane30/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kennedipane30/kennedipane30/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/kennedipane30/kennedipane30/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+<!-- Animasi Snake -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kennedipane30/Kennedi/output/github-snake-dark.svg" />
