@@ -49,20 +49,46 @@ An <b>Information Technology</b> student at <b>Institut Teknologi Del</b>. with 
 
 <br/>
 
-<!-- Baris 1: GitHub (kiri) & Instagram (kanan) -->
-<a href="https://github.com/kennedipane30"><img src="https://img.shields.io/badge/GitHub-kennedipane30-1F2937?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" height="52" alt="GitHub" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/kenn_edii_pane/"><img src="https://img.shields.io/badge/Instagram-kenn__edii__pane-1F2937?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0D1117" height="52" alt="Instagram" /></a>
-
-<br/>
-
-<!-- Baris 2: LinkedIn (kiri) & Portfolio (kanan) -->
-<a href="https://www.linkedin.com/in/kennedi-pane-83144b399"><img src="https://img.shields.io/badge/LinkedIn-Kennedi%20Pane-1F2937?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0D1117" height="52" alt="LinkedIn" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://kennedi.panee.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-kennedi.panee.workers.dev-1F2937?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=0D1117" height="52" alt="Portfolio" /></a>
+<table align="center">
+  <tr>
+    <td width="360" valign="middle">
+      <a href="https://github.com/kennedipane30">
+        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="72" align="left" hspace="14" vspace="10" alt="GitHub" />
+      </a>
+      <br/>
+      <b>GitHub</b><br/>
+      <a href="https://github.com/kennedipane30">kennedipane30</a>
+    </td>
+    <td width="360" valign="middle">
+      <a href="https://www.instagram.com/kenn_edii_pane/">
+        <img src="https://skillicons.dev/icons?i=instagram" width="72" align="left" hspace="14" vspace="10" alt="Instagram" />
+      </a>
+      <br/>
+      <b>Instagram</b><br/>
+      <a href="https://www.instagram.com/kenn_edii_pane/">@kenn_edii_pane</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="360" valign="middle">
+      <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
+        <img src="https://skillicons.dev/icons?i=linkedin" width="72" align="left" hspace="14" vspace="10" alt="LinkedIn" />
+      </a>
+      <br/>
+      <b>LinkedIn</b><br/>
+      <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">Kennedi Pane</a>
+    </td>
+    <td width="360" valign="middle">
+      <a href="https://kennedi.panee.workers.dev/">
+        <img src="https://skillicons.dev/icons?i=cloudflare" width="72" align="left" hspace="14" vspace="10" alt="Portfolio" />
+      </a>
+      <br/>
+      <b>Portfolio</b><br/>
+      <a href="https://kennedi.panee.workers.dev/">kennedi.panee.workers.dev</a>
+    </td>
+  </tr>
+</table>
 
 </div>
-
 ###  My Contribution Snake
 
 <p align="center">
