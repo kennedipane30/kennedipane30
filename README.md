@@ -15,44 +15,45 @@
 
 <br/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=kennedipane30&label=PROFILE%20VIEWS&color=0D1117&style=flat-square" />
-</p>
-
 </div>
 
 ---
 
 ## `> whoami`
 
-<img align="right" width="280" src="https://github-readme-stats.vercel.app/api?username=kennedipane30&show_icons=true&hide_border=true&title_color=58C4F6&icon_color=58C4F6&text_color=C9D1D9&bg_color=0D1117&rank_icon=github" />
+<table border="0">
+<tr>
+<td width="60%" valign="top">
 
-```yaml
-name: Kennedi Pane
-role: Software Engineer & Developer
-location: Sitoluama, North Sumatra, Indonesia
+### 👨‍💻 Kennedi Pane
 
-education:
-  institution: Institut Teknologi Del
+**Software Engineer & Developer**
 
-interests:
-  - Web Development
-  - Software Engineering
-  - Cloud Technologies
-  - Backend Development
-  - System Development
+I'm a technology enthusiast passionate about building digital solutions, exploring modern technologies, and developing software that solves real-world problems.
 
-currently_learning:
-  - Web Technologies
-  - Cloud Computing
-  - Software Architecture
-```
+- 🎓 Informatics Student at Institut Teknologi Del
+- 🌐 Focused on Web Development
+- ☁️ Exploring Cloud Technologies
+- 💻 Interested in Software Engineering & Backend Development
+- 🚀 Always learning and building something new
+
+<br/>
+
+`BUILD > LEARN > INNOVATE`
+
+</td>
+
+<td width="40%" valign="top">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kennedipane30&show_icons=true&hide_border=true&title_color=58C4F6&icon_color=58C4F6&text_color=C9D1D9&bg_color=0D1117&rank_icon=github" width="100%" />
+
+</td>
+</tr>
+</table>
 
 I'm a technology enthusiast with a strong interest in software development, web technologies, and cloud computing.
 
 I enjoy exploring new technologies, building applications, solving problems, and transforming ideas into functional digital solutions.
-
-<br clear="right"/>
 
 ---
 
@@ -175,7 +176,6 @@ I enjoy exploring new technologies, building applications, solving problems, and
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=100&section=footer" width="100%" />
 
 </div>
-
 
 ---
 
