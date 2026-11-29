@@ -8,24 +8,16 @@
 
 <br/>
 
-<a href="https://kennedi.panee.workers.dev/">
-<img src="https://img.shields.io/badge/PORTFOLIO-kennedi.panee.workers.dev-58C4F6?style=for-the-badge&logo=cloudflare&logoColor=0D1117&labelColor=0D1117" />
-</a>
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=58C4F6&center=true&vCenter=true&width=600&height=50&lines=I'm+a+Data+Analyst;I'm+a+Software+Engineer;I'm+a+Fullstack+Developer" alt="Typing SVG" />
 
 <br/>
 
 <p align="center">
-👋 <b>Hi, I'm Kennedi Pane!</b><br/>
-A <b>Software Engineer</b>, <b>Developer</b>, and <b>Data Analyst</b><br/>
-studying <b>D3 Information Technology</b> at <b>Institut Teknologi Del</b>,<br/>
-based in <b>Sitoluama, Indonesia</b>.<br/>
-I love <b>building digital solutions</b>, <b>turning raw data into insights</b>,<br/>
-and creating software that <b>solves real-world problems</b>.
+I am <b>Kennedi Pane</b>, a <b>Data Analyst</b> and <b>Software Engineer</b> from <b>Sitoluama, North Sumatra</b>.<br/>
+An <b>Information Technology</b> student at <b>Institut Teknologi Del</b><br/>
+with expertise in <b>web development</b>, <b>mobile applications</b>, <b>backend development</b>,<br/>
+as well as <b>data analysis</b> and <b>machine learning</b>.
 </p>
-
-<div align="center">
 
 <a href="https://kennedi.panee.workers.dev/">
 <img src="https://img.shields.io/badge/View%20My%20Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58C4F6&labelColor=0D1117&color=58C4F6" />
@@ -43,15 +35,16 @@ and creating software that <b>solves real-world problems</b>.
 
 <br/>
 
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=powerbi&logoColor=F2C811&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=tableau&logoColor=E97627&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=googlecolab&logoColor=F9AB00&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=virtualbox&logoColor=2D86C7&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=cisco&logoColor=1BA0D7&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=scikitlearn&logoColor=F7931E&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD&logoSize=auto" />
-<img height="48" src="https://img.shields.io/badge/-%20%20%20-242938?style=for-the-badge&logo=xampp&logoColor=FB7A24&logoSize=auto" />
+<img src="https://img.shields.io/badge/Power%20BI-242938?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/Tableau-242938?style=for-the-badge&logo=tableau&logoColor=E97627" />
+<img src="https://img.shields.io/badge/Apache%20Spark-242938?style=for-the-badge&logo=apachespark&logoColor=E25A1C" />
+<img src="https://img.shields.io/badge/Google%20Colab-242938?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" />
+<img src="https://img.shields.io/badge/Draw.io-242938?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705" />
+<img src="https://img.shields.io/badge/Oracle%20VM-242938?style=for-the-badge&logo=virtualbox&logoColor=2D86C7" />
+<img src="https://img.shields.io/badge/Router-242938?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
+<img src="https://img.shields.io/badge/Machine%20Learning-242938?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
+<img src="https://img.shields.io/badge/Laragon-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD" />
+<img src="https://img.shields.io/badge/XAMPP-242938?style=for-the-badge&logo=xampp&logoColor=FB7A24" />
 
 </div>
 
@@ -65,17 +58,14 @@ and creating software that <b>solves real-world problems</b>.
 
 <br/><br/>
 
+<a href="https://www.instagram.com/kenn_edii_pane/">
+<img src="https://img.shields.io/badge/Instagram-kenn__edii__pane-5B7DB1?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 <a href="https://github.com/kennedipane30">
-<img src="https://img.shields.io/badge/-kennedipane30-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-kennedipane30-5B7DB1?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/kennedi-pane-83144b399">
-<img src="https://img.shields.io/badge/-Kennedi%20Pane-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/kenn_edii_pane/">
-<img src="https://img.shields.io/badge/-kenn__edii__pane-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://kennedi.panee.workers.dev/">
-<img src="https://img.shields.io/badge/-kennedi.panee.workers.dev-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Kennedi%20Pane-5B7DB1?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
